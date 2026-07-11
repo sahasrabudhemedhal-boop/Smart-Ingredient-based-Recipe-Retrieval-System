@@ -1,5 +1,11 @@
 # Smart-Ingredient-based-Recipe-Retrieval-System
-Developed a Smart Ingredient-Based Recipe Retrieval System using PHP and PostgreSQL, enabling ingredient-based recipe search with filters,  user authentication, ratings, comments, and an admin dashboard for recipe management. 
+The Smart Ingredient-Based Recipe Retrieval System is a web-based application designed to help users discover recipes based on the ingredients they have available. The system simplifies recipe searching by providing personalized recommendations and advanced filtering options for an enhanced user experience.
+
+The application supports two user roles: Visitor and Admin. Visitors can enter available ingredients, and an AJAX-based auto-suggestion feature dynamically suggests matching ingredients from the PostgreSQL database as they type. Based on the selected ingredients, relevant recipes are retrieved and displayed.
+
+Users can further refine their search using filters such as cooking time, recipe type, vegetarian/non-vegetarian preference, and difficulty level. Selecting a recipe displays detailed cooking instructions and recipe information. Visitors can also submit ratings and comments, which are securely stored in the PostgreSQL database.
+
+The Admin module includes a secure login system that enables administrators to efficiently manage recipe data. Administrators can add, view, edit, update, and delete recipes through a dedicated dashboard, ensuring the recipe database remains accurate and up to date.
 
 # Technologies Used
 
